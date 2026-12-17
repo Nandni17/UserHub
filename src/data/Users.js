@@ -28,7 +28,28 @@ const users = [
         City : "Peshawar",
         status : "Inactive",
         createdat : "2022-06-08"
-    }
+    },
+     {
+        id : 4,
+        name : "Usman Ali",
+        email : "usman@gmail.com",
+        phone : "922-456-7890",
+        gender : "Male",
+        City : "Peshawar",
+        status : "Inactive",
+        createdat : "2022-06-08"
+    },
+     {
+        id : 5,
+        name : "Usha Ali",
+        email : "usha@gmail.com",
+        phone : "922-456-7890",
+        gender : "Female",
+        City : "Peshawar",
+        status : "Active",
+        createdat : "2022-06-08"
+    },
+
 ];
 
 export default users;
