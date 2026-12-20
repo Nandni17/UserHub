@@ -1,16 +1,79 @@
-# React + Vite
+# UserHub – Full Stack User Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+UserHub is a full-stack user management application designed to provide an interactive dashboard for managing and monitoring user information.
 
-Currently, two official plugins are available:
+The project is being developed using React.js for the frontend, Node.js and Express.js for the backend, and MongoDB for database management.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The frontend interface is almost complete. Backend development, database integration, and application functionality are the next development milestones.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- Tailwind CSS
+- Lucide React
 
-## Expanding the ESLint configuration
+**Backend (Planned)**
+- Node.js
+- Express.js
+- RESTful APIs
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Database (Planned)**
+- MongoDB
+- Mongoose
+
+## Planned Features
+
+- User management and CRUD operations.
+- Dynamic user statistics.
+- Total users overview.
+- Active and inactive user tracking.
+- Gender-based user statistics.
+- Backend API integration.
+- MongoDB database connectivity.
+- Data fetching and rendering.
+- State management.
+- User data validation and error handling.
+
+## Project Structure
+
+```text
+UserHub/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   └── package.json
+│
+├── backend/        
+│
+└── README.md
+```
+
+## Getting Started
+
+### Frontend Setup
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd UserHub
+npm install
+npm run dev
+```
+
+Backend setup instructions will be added once backend development is completed.
+
+## Project Goal
+
+The goal of UserHub is to build a complete full-stack application while gaining practical experience in frontend development, REST API design, backend development, database management, and full-stack integration.
+
+## Author
+
+**Nandni Kumari**
+
+GitHub: [Nandni17](https://github.com/Nandni17)
