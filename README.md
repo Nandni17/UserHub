@@ -60,7 +60,7 @@ UserHub/
 ### Frontend Setup
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Nandni17/UserHub
 cd UserHub
 npm install
 npm run dev
